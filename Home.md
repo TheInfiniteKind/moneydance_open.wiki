@@ -40,10 +40,9 @@ Extensions can receive notifications when certain events occur. To receive these
 
     public void handleEvent(String eventURI)
 Because events are identified by simple strings, new ones can be added. Some of the events that are fired now include:
-
-md:file:opening (file will be opened)
-md:account:root (homepage was selected)
-md:file:opened (file was opened)
-md:file:closing (file will be closed)
-md:account:select (acount was selected)
-md:viewreminders (reminders were selected/viewed)
+* md:file:opening (file will be opened)
+* md:account:root (homepage was selected)
+* md:file:opened (file was opened)
+* md:file:closing (file will be closed)
+* md:account:select (acount was selected)
+* md:viewreminders (reminders were selected/viewed)
