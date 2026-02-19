@@ -1,4 +1,3 @@
-Extending Moneydance
 Moneydance enables advanced users to develop extensions using a free Extension Developer's Kit that is easy to download and use. The developer's kit includes sample code, the necessary libraries to package and sign your extension, and an ANT build file for compiling, packaging, and signing your extension.
 
 The Moneydance API that can be used from your extension code is available here:
