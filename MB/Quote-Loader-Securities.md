@@ -30,7 +30,7 @@ Select the exchange you are interested in and click on OK. You will see the sele
 
 You can check what Ticker will be used by right clicking the Exchange field for the row you are interested in.  You will see a screen like this:
 
-![quoteloadexchangeright.JPG](MB/images/quoteloadexchangeright.JPG)
+![quoteloadexchangeright.jpg](MB/images/quoteloadexchangeright.jpg)
 
 As you see you can test the ticker.  This will send a test to the selected source. You will receive a message saying whether or not the test was successful.
 
@@ -54,7 +54,7 @@ There are 5 different sources to select from. The are from two web sites: The Fi
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
-![quoteloadsourceright3.JPG](MB/images/quoteloadsourceright4.JPG)
+![quoteloadsourceright4.jpg](MB/images/quoteloadsourceright4.jpg)
 
 You can set all lines to the same source by selecting the appropriate line.
 

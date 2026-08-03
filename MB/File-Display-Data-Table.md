@@ -4,7 +4,7 @@
 
 The Data Table shows the individual fields of  the record, for example:
 
-![fddata table.jpg](MB/images/fddata%20table.jpg)
+![fddata table.jpg](MB/images/fddata-table.jpg)
 
 Certain fields have been blanked for privacy reasons.
 

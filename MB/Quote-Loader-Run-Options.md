@@ -4,11 +4,11 @@ The Quote Loader can run in Manual Mode or Automatic Mode.
 
 In Manual Mode the user controls when the prices are obtained by clicking on the Get Exchange Rates or Get Prices buttons.
 
-In Automatic Mode the program is run on specified dates.  Each time MoneyDance is opened the program will check to see if a run is required.  If the Next Run Date is less than or equal to today's date and the last run date is less than today the program will be run.  It will go through your securities and/or currencies and obtain prices using the saved parameters.  Please note that if you have not set up and saved the parameters this will not do anything. If you wish to understand the way Quote Loader handles these parameters please read [This](Quote Loader Autorun).
+In Automatic Mode the program is run on specified dates.  Each time MoneyDance is opened the program will check to see if a run is required.  If the Next Run Date is less than or equal to today's date and the last run date is less than today the program will be run.  It will go through your securities and/or currencies and obtain prices using the saved parameters.  Please note that if you have not set up and saved the parameters this will not do anything. If you wish to understand the way Quote Loader handles these parameters please read [This](Quote-Loader-Autorun).
 
 To control the run type use the options at the top of the screen, which look like this:
 
-![quoteloadlabeltop30202.jpg](MB/images//2373644778-quoteloadlabeltop30202.jpg)
+![quoteloadlabeltop30202.jpg](MB/images/2373644778-quoteloadlabeltop30202.jpg)
 
 There are two settings that need to be set up for automatic running.
 
@@ -42,7 +42,7 @@ The available run types are:
 
 If you select Daily you will be presented with this message:
 
-![quoteloademptydaily.jpg](MB/images//1162042978-quoteloademptydaily.jpg)
+![quoteloademptydaily.jpg](MB/images/quoteloademptydaily.jpg)
 
 Just change the Next date (5) to the date of your first run.  The program will run daily from then on.  If you miss a day then it will run when MoneyDance is opened and then daily from then on.
 
@@ -50,7 +50,7 @@ Just change the Next date (5) to the date of your first run.  The program will r
 
 If you select Weekly you will be presented with this screen:
 
-![quoteloademptyweekly.jpg](MB/images//3997935384-quoteloademptyweekly.jpg)
+![quoteloademptyweekly.jpg](MB/images/quoteloademptyweekly.jpg)
 
 Select which day you wish the program to run.  If you miss that day then the program will run the next time you open MoneyDance.  It will then revert to the weekly schedule.
 
@@ -58,7 +58,7 @@ Select which day you wish the program to run.  If you miss that day then the pro
 
 If you select Monthly you will be presented with this screen:
 
-![quoteloademptymonthly.jpg](MB/images//407086225-quoteloademptymonthly.jpg)
+![quoteloademptymonthly.jpg](MB/images/quoteloademptymonthly.jpg)
 
 The options available to you are:
 
@@ -73,7 +73,7 @@ If you miss the day it will run the next time you open MoneyDance and then rever
 
 If you select Quarterly you will be presented with this screen:
 
-![quoteloademptyquarterly.jpg](MB/images//3890695972-quoteloademptyquarterly.jpg)
+![quoteloademptyquarterly.jpg](MB/images/quoteloademptyquarterly.jpg)
 
 The options available to you are:
 
@@ -87,7 +87,7 @@ If you miss the day it will run the next time you open MoneyDance and then rever
 
 If you select Yearly you will be presented with this message:
 
-![quoteloademptyyearly.jpg](MB/images//1329794007-quoteloademptyyearly.jpg)
+![quoteloademptyyearly.jpg](MB/images/quoteloademptyyearly.jpg)
 
 Just change the Next date (5) to the date of your first run.  The program will run each year on the same date. If you miss that day then it will run when MoneyDance is opened and then yearly from then on.
 
@@ -97,6 +97,6 @@ The last date the auto run occurred is shown in field (4).  If you find that the
 
 Field (5) shows the next expected run date. 
 
-[Next](Quote Loader Selection Criteria)
+[Next](Quote-Loader-Selection-Criteria)
 
 **NOTE: If you change any of the run options click on the Reset Auto Run button (11).**  This will reset the auto run capability to match the new parameters. **NOTE: If your changes cause Quote Loader to run straight away you will receive a message asking if you wish to close Quote Loader to allow the auto run to proceed.  If you answer no Quote Loader will wait until the next scheduled time.**

@@ -8,7 +8,7 @@ The Quote Loader can handle three types of quotations:
 
 You select which ones you want to process using the options at the top of the screen:
 
-![quoteloadlabeltop30202.jpg](MB/images//1167687623-quoteloadlabeltop30202.jpg)
+![quoteloadlabeltop30202.jpg](MB/images/quoteloadlabeltop30202.jpg)
 
 By default you will be presented with a list of securities that are assigned to an Investment Account, for which you have holdings.  If you wish to include Securities without any holdings click on 'Include zero accounts' (6).
 
@@ -49,4 +49,4 @@ ticker,name,price,trade date,volume
 
 The price will always have a period as the decimal point as the file is a comma separated value file.
 
-[Prev](Quote Loader Run Options)-[Next](Quote Loader Price Options)
+[Prev](Quote-Loader-Run-Options)-[Next](Quote Loader Price Options)

@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>Report Writer Report Definitions
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>Report Writer Report Definitions
 
 Report Definitions bring everything together.  You select the Data Selection Group to specify which records will be output in this report, the Data Filter Parameters to specify which of the chosen records will be output, and the type of output.
 
@@ -34,7 +34,7 @@ Lastly, to actually run the report select the entry on the main screen and click
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](Report%20Writer)**
-* **[Data Filters](Report%20Writer%20Filters)**
-* **[Data Filter Parameters](Report%20Writer%20Filter%20Parameters)**
-* **[Data Selection Groups](Report%20Writer%20Selection%20Groups)**
+* **[Report Writer](Report-Writer)**
+* **[Data Filters](Report-Writer-Filters)**
+* **[Data Filter Parameters](Report-Writer-Filter-Parameters)**
+* **[Data Selection Groups](Report-Writer-Selection-Groups)**

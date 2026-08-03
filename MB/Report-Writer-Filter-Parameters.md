@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>[Data Filters](Report%20Writer%20Filters)>Filter Parameters
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>[Data Filters](Report-Writer-Filters)>Filter Parameters
 
 The filter parameters available with Report Writer are defined in the 'Data Filter Parameters' screen on the main screen.  As shown here:
 
@@ -50,7 +50,7 @@ To select all of the entries click on 'Select All', to deselect all click on 'De
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](Report%20Writer)**
-* **[Data Filters](Report%20Writer%20Filters)**
-* **[Data Selection Groups](Report%20Writer%20Selection%20Groups)**
-* **[Reports](Report%20Writer%20Reports)**
+* **[Report Writer](Report-Writer)**
+* **[Data Filters](Report-Writer-Filters)**
+* **[Data Selection Groups](Report-Writer-Selection-Groups)**
+* **[Reports](Report-Writer-Reports)**

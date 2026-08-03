@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>[Report Writer Filters](Report%20Writer%20Filters)>Filters by Record
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>[Report Writer Filters](Report-Writer-Filters)>Filters by Record
 
 The filtering of records is as follows:
 

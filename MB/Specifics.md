@@ -41,7 +41,7 @@ public void handleEvent(String appEvent) {
 ```
 (Thanks to Kevin Stembridge for this).
 
-[See](Application Events) for other events that can occur.
+[See](Application-Events) for other events that can occur.
 
 ## Lists
 

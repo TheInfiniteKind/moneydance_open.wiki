@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Quote Loader](Quote Loader)>How Quote Loader Works
+[Home](MB)>[Extensions](Extensions)>[Quote Loader](Quote Loader)>How-Quote-Loader-Works
 
 # Introduction #
 Quote Loader is an automated way of reading price data from web pages.  It provides access to security prices and currency rates available from ft.com and finance,yahoo.com.  

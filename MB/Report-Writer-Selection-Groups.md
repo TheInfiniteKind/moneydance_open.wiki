@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>Report Writer Selection Groups
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>Report Writer Selection Groups
 
 Data Selection Groups determine which records will be output in a Report.You can also determine which fields within the group are output.
 
@@ -34,7 +34,7 @@ Check Box (4) indicates if the Account records should include the security recor
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](Report%20Writer)**
-* **[Data Filters](Report%20Writer%20Filters)**
-* **[Data Filter Parameters](Report%20Writer%20Filter%20Parameters)**
-* **[Reports](Report%20Writer%20Reports)**
+* **[Report Writer](Report-Writer)**
+* **[Data Filters](Report-Writer-Filters)**
+* **[Data Filter Parameters](Report-Writer-Filter-Parameters)**
+* **[Reports](Report-Writer-Reports)**

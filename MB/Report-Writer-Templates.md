@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>Report Writer Templates
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>Report Writer Templates
 
 Jasper Report Templates are managed via Jasper Studio. You can create your own or download the templates available from other users. If you wish to make your template available to other people please send a message to mike.r.bray at hotmail.com.  Please include your template and any required graphics and the following information:
 
@@ -22,7 +22,7 @@ The Target Platforms is also important.  There is a difference to the fonts avai
 
 To select a template(s) check box (1) for those templates required and click on button (2). When you have finished click on button (3).  Use button (4) to close the screen.
 
-* **[Data Filters](Report%20Writer%20Filters)**
-* **[Data Filter Parameters](Report%20Writer%20Filter%20Parameters)**
-* **[Data Selection Groups](Report%20Writer%20Selection%20Groups)**
-* **[Reports](Report%20Writer%20Reports)**
+* **[Data Filters](Report-Writer-Filters)**
+* **[Data Filter Parameters](Report-Writer-Filter-Parameters)**
+* **[Data Selection Groups](Report-Writer-Selection-Groups)**
+* **[Reports](Report-Writer-Reports)**

@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>[Data Filters](Report%20Writer%20Filters)>Filter by Record
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>[Data Filters](Report-Writer-Filters)>Filter by Record
 
 As mentioned there are a number of filters, not all apply to every record.  The following table will help you understand how to select records:
 

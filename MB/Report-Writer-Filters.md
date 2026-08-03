@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Report Writer](Report%20Writer)>Report Writer Filters
+[Home](MB)>[Extensions](Extensions)>[Report Writer](Report-Writer)>Report Writer Filters
 
 # Filters #
 
@@ -17,7 +17,7 @@ The user can create a set of filters that determine which data is extracted.  Th
 
 All filters are optional.  If you do not enter any filters all records determined by the Selection Group will be extracted. 
 
-Typically  'From date' and 'To date' are entered though none of the other filters need to be entered.  If no other filters are entered  all records will be extracted within the date range entered.  **Note:** not all records have dates and therefore the date filter will  apply. See  ** [Selecting Records](Report%20Writer%20Filter%20by%20Record) ** to see which filters apply to which records.
+Typically  'From date' and 'To date' are entered though none of the other filters need to be entered.  If no other filters are entered  all records will be extracted within the date range entered.  **Note:** not all records have dates and therefore the date filter will  apply. See  ** [Selecting Records](Report-Writer-Filter-by-Record) ** to see which filters apply to which records.
 
 If filters are entered each record to be extracted will be tested against each filter and if valid the record is extracted.  If any of the filters are invalid then the record is not extracted.
 
@@ -122,11 +122,11 @@ Report Writer will output 1 record for each Investment transaction.  It will con
 
 ### Specifying Filters ###
 
-Filters are specified in 'Data Filter Parameters'. More details can be found ** [here](Report%20Writer%20Filter%20Parameters) **
+Filters are specified in 'Data Filter Parameters'. More details can be found ** [here](Report-Writer-Filter-Parameters) **
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](Report%20Writer)**
-* **[Data Filter Parameters](Report%20Writer%20Filter%20Parameters)**
-* **[Data Selection Groups](Report%20Writer%20Selection%20Groups)**
-* **[Reports](Report%20Writer%20Reports)**
+* **[Report Writer](Report-Writer)**
+* **[Data Filter Parameters](Report-Writer-Filter-Parameters)**
+* **[Data Selection Groups](Report-Writer-Selection-Groups)**
+* **[Reports](Report-Writer-Reports)**
