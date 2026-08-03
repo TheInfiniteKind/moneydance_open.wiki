@@ -4,7 +4,7 @@
 
 ## Introduction
 
-This section of the Wiki presents my views of how to develop extensions for Moneydance.  The Infinite Kind has provided some information but most of what you need is determined from looking at examples.
+This section of the Wiki presents my views of how to develop extensions for Moneydance.  Infinite Kind has provided some information but most of what you need is determined from looking at examples.
 
 The information provided is basically in two parts:
 

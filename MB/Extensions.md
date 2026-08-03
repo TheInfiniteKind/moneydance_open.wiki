@@ -39,7 +39,7 @@ In addition to the Preferences certain extensions store parameters in other file
 <a id="download"></a>
 ## Download
 
-The Quote Loader extension is now available from The Infinite Kind via the 'Manage Extension' tab under Extensions.  You can download many of these from the IK servers - as shown below:
+The Quote Loader extension is now available from Infinite Kind via the 'Manage Extension' tab under Extensions.  You can download many of these from the IK servers - as shown below:
 
 To install any extension please do the following:
 

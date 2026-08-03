@@ -13,7 +13,7 @@ In April 2024 Yahoo changed its web page again invalidating Quote Loader again. 
 
 **Please do not abuse this service.  Yahoo might disable our access again if they detect over use of their web pages.**
 
-You use this extension at your own risk.  I am not part of The Infinite Kind support and I am providing this extension for free.  Support is on an 'As Available' basis.
+You use this extension at your own risk.  I am not part of Infinite Kind's support and I am providing this extension for free.  Support is on an 'As Available' basis.
 
 ## What does the extension do?
 

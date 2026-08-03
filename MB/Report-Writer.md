@@ -1,6 +1,6 @@
 [Home](MB)>[Extensions](Extensions)>Report Writer
 
-Welcome to the wiki for the Moneydance Report Writer Extension. This is the second release of this extension.  The main changes in this release are the removal of the Jasper Reports interface and the removal of JavaFX as the UI model. This is to help The Infinite Kind (TIK) move Moneydance to newer versions of the Java JRE and to support ARM based processors.
+Welcome to the wiki for the Moneydance Report Writer Extension. This is the second release of this extension.  The main changes in this release are the removal of the Jasper Reports interface and the removal of JavaFX as the UI model. This is to help Infinite Kind (TIK) move Moneydance to newer versions of the Java JRE and to support ARM based processors.
 
 This extension is a general purpose data extractor and reporter for Moneydance.  It allows the user to extract data from a Moneydance file and output it to a Comma Separated Values file (.csv), an Excel Spreadsheet (.xlsx) or an h2 database.
 
@@ -56,7 +56,7 @@ Do the following:
 3. Select Extensions/Manage Extensions
 4. Click on Button 'Add From File'
 5. Select the downloaded file
-6. If Moneydance tells you that the extension is unsigned, don't worry it means that The Infinite Kind has not reviewed the extension.  This extension does not update your Moneydance file. Just allow the install to continue.
+6. If Moneydance tells you that the extension is unsigned, don't worry it means that Infinite Kind has not reviewed the extension.  This extension does not update your Moneydance file. Just allow the install to continue.
 7. Once installed click on the 'Installed' tab, Report Writer should be displayed.
 8. Exit the Manage Extensions window
 9. Restart Moneydance

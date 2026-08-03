@@ -1,4 +1,4 @@
-With 2019 The Infinite Kind (TIK) has extended the installation method for Windows based machines.  If you currently use Moneydance on Windows 7 or earlier then you will continue to use the EXE installation method as described below.  If you are using Windows 8.1 or 10 then it is recommended that you use the APPX method.
+With 2019 Infinite Kind (TIK) extended the installation method for Windows based machines.  If you currently use Moneydance on Windows 7 or earlier then you will continue to use the EXE installation method as described below.  If you are using Windows 8.1 or 10 then it is recommended that you use the APPX method.
 
 ##APPX Method##
 

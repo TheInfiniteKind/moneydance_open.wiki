@@ -4,7 +4,7 @@
 
 ## Moneydance Extensions
 
-Moneydance is a Personal Finance package developed by The Infinite Kind (see [Infinite Kind](http://infinitekind.com/))
+Moneydance is a Personal Finance package developed by Infinite Kind (see [Infinite Kind](http://infinitekind.com/))
 
 It allows users to develop their own extensions.  Here a few extensions you may find useful.
 
