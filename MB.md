@@ -8,8 +8,8 @@ Introduction
 
 The Wiki/site is split into a number of different areas:
 
-1. Information about the Moneydance Personal Finance package (see [Moneydance](MB/Moneydance-Information))
-2. Extensions for Moneydance developed by Mike Bray (see [Extensions](MB/Extensions))
+1. Information about the Moneydance Personal Finance package (see [Moneydance](Moneydance-Information))
+2. Extensions for Moneydance developed by Mike Bray (see [Extensions](Extensions))
 
 
 
