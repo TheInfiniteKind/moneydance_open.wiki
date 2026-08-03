@@ -4,18 +4,31 @@
 
 ## Required Software
 
-You will need a Java Development Kit.  Moneydance 2015 comes with the Java 1.8 runtime and Moneydance 2019 comes with Java 11. TIK updates the version of Java being used with each build, for example build 5064 (Moneydance 2023) comes with the Eclipse Adoptium version 21.  If you are developing extensions make sure you match your environment with the version of Moneydance and Java you are using.
+You will need a Java Development Kit.  Moneydance 2015 bundles the Java 1.8 runtime, and Moneydance 2019 bundles Java 11 runtime. Moneydance 2026 bundles Java 25 runtime.
+
+TIK updates the bundled version of Java runtime being used with each build. 
+
+If you are developing extensions use the latest JDK available, but lock the target language level to 17 for maximum backwards compatibility. 
 
 **Note:** You can not use the JRE provided with Moneydance, you need to install the equivalent JDK.
 
-You will need something to run your build file such as ANT.
+You will need Gradle (wrapper) version 9 to build your extension (i.e. `gradlew`).
 
-Any IDE will work, though one built for Java will help, for example Eclipse or JetBrains IDEA.
+Any IDE should work, though one built for Java will help, for example JetBrains IntelliJ IDEA.
 
 ## Compiling Your Extension
 
-Extensions are held in a Java zip file with an file extension of .mxt.  Basically this is a .jar file with the addition of a signature file.  This file is used by Moneydance to verify that an extension has been validated by InfiniteKind.  The .mxt file is created along with the signature file by running the **Keyadmin** application.  The provided build.xml has the code to do this:
+Extensions are held in a zip file with a file extension of .mxt.  Basically this is a Java `jar` file with the addition of a signature file.  This signature is used by Moneydance to verify that an extension has been validated by InfiniteKind.  The .mxt file is created along with the signature by running the **Keyadmin** application.  The DevKit and Open Source repo bundled `gradle.build` script knows how to do this:
 
+Refer: [IK Development](http://infinitekind.com/developer) for more details
+
+The Moneydance Open Source repository at <https://github.com/TheInfiniteKind/moneydance_open> and ([`GitHub repo`](https://github.com/TheInfiniteKind/moneydance_open.git)) contains real, working extensions that you can clone, fork, and use as reference implementations or a starting point for your own extension. This open source repo is essentially a larger version of the DevKit:  
+
+This open source repo now stores the code for Mike Bray's extensions, along with the build scripts.
+
+---
+
+The information below is now outdated, but can be referred to for reference (as of August 2026)
 
 ```
 #!Xml
@@ -31,7 +44,7 @@ Extensions are held in a Java zip file with an file extension of .mxt.  Basicall
 	
 
 ```
-Before you can compile your code you need to create the keys to be used by **Keyadmin**.  You do this by running the build file with the target **genkeys**, i.e
+Before you can compile your code you need to create the keys to be used by **`Keyadmin`**.  You do this by running the build file with the target **`genkeys`**, i.e
 
 
 ```
