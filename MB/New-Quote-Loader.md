@@ -72,10 +72,7 @@ The data is described on the following pages:
 
 It is possible to change how Exchange Rates are viewed using the options on the Parameters tab.  You can choose to have Exchange Rates and Securities on the same tab in which case it will look like this:
 
-![quoteload3200main2tabslabel.jpg](https://raw.githubusercontent.com/wiki/TheInfiniteKind/moneydance_open/MB/images/quoteload3200main2tabslabel.jpg)
 ![quoteload3200main2tabslabel.jpg](MB/images/quoteload3200main2tabslabel.jpg)
-![quoteload3200main2tabslabel.jpg](/MB/images/quoteload3200main2tabslabel.jpg)
-![quoteload3200main2tabslabel.jpg](quoteload3200main2tabslabel.jpg)
 
 The line between the two tables can be moved up or down to suit.
 
