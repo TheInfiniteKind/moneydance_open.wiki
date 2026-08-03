@@ -1,4 +1,4 @@
-Welcome to the moneydance_open wiki. This is the home for Open Source extensions that can be installed into Moneydance
+Welcome to the moneydance_open wiki. This repo is the home for Open Source extensions that can be installed into Moneydance
 
 Moneydance enables advanced users to develop extensions using a free Extension Developer's Kit that is easy to download and use.
 Please see: [IK Developer page](https://infinitekind.com/developer)
