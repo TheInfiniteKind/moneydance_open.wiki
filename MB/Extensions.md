@@ -19,7 +19,7 @@ The extensions available are:
 
 5. [Budget Report](Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories.
 
-6. [Quote Loader](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com.
+6. [Quote Loader](MB/New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com.
 
 7. [QIF Loader](QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK.
 
