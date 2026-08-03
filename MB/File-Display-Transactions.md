@@ -1,0 +1,17 @@
+[Home](MB)>[Extensions](Extensions)>[File Display](File-Display)>Transactions
+
+# Viewing the Transactions
+
+When you click on **View Transactions** you will see the transactions for the period/account you selected on the [Menu](File-Display-Menu).  It will look like this:
+
+![transactions.jpg](MB/images/transactions.jpg)
+
+This table can be sorted.  Just click on the column header and the table will be sorted on this column.  Clicking it again will reverse the sequence.
+
+If you wish to see more detail of an individual transaction click on the transaction and a separate window will be displayed.
+
+![singletran.jpg](MB/images/singletran.jpg)
+
+If there are any tags for the transaction these will also be displayed
+
+[Prev](File-Display-Data-Table)-[Up](File-Display-Introduction)
