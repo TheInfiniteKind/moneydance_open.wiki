@@ -1,7 +1,7 @@
 [Home](MB)>[Extensions](Extensions)>QIF Loader
 # Welcome
 
-Welcome to the wiki for the Moneydance QIF File Loader Extension
+Welcome to the wiki for the Moneydance QIF Loader Extension
 
 ## What does the extension do
 
