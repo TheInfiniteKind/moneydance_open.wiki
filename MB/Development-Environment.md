@@ -14,6 +14,8 @@ If you are developing extensions use the latest JDK available, but lock the targ
 
 You will need Gradle (wrapper) version 9 to build your extension (i.e. `gradlew`).
 
+Later build of Moneydance have large sections of code converted to Kotlin. However, it still all runs on the JVM. You can write pure Java, pure Kotlin, or mixed Java/Kotlin extensions. You may need access to the Kotlin pluin (version 2.3.21), and you should lock your language and api targets t0 1.9. Will probably need access to the kotlin stdlib 1.9 jar. Again, all this is provided by the latest DevKit and Open Source repo.
+
 Any IDE should work, though one built for Java will help, for example JetBrains IntelliJ IDEA.
 
 ## Compiling Your Extension
