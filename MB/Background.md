@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>Backgound
+[Home](Home)>[Moneydance](Moneydance-Information)>Backgound
 # Background Information about Moneydance
 
 There is a reasonable set of articles available for Moneydance [(Knowledge Base)](https://infinitekind.tenderapp.com/kb).  They describe how to do things.  What it doesn't do is explain how Moneydance works under the covers.  Here I have started to compile some information that has been gleaned from writing extensions.
