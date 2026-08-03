@@ -1,4 +1,4 @@
-[Home](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB)>[Extensions](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Extensions)>Quote Loader
+[Home](MB)>[Extensions](Extensions)>Quote Loader
 
 Welcome to the wiki for the Moneydance Quote Loader Extension. This is a new version of the popular extension being used by several users to download Security prices and Exchange Rates.
 
@@ -24,7 +24,7 @@ Quote Loader is designed to be used in two modes:
 * Manual Mode - you set up the parameters as required and execute the 'Get Prices' action
 * Automatic Mode - Quote Loader gets loaded when Moneydance is opened. It works out whether or not a run should be made (based on your Parameters) and if so executes the run.  You can not open Quote Loader whilst an Automatic run is executing.
 
-See [Automatic Running](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Quote-Loader-Automatic-Running) and [Parameters](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Quote-Loader-Parameters).
+See [Automatic Running](Quote-Loader-Automatic-Running) and [Parameters](Quote-Loader-Parameters).
 
 ## Exchange Tickers
 
@@ -34,13 +34,13 @@ Moneydance is designed to only have one Security record per ticker, you then add
 
 In very rare cases you may need to have more than one record for a security.  This is not the norm but may be necessary.  In this case you should set the ticker on the second security record to the ticker of the first one with an extension identified by the character '#'.  For example  AAPL for Apple and AAPL#1 for the second record.
 
-In this case Quote Loader will look up the price for AAPL but save that price to both the AAPL and AAPL#1 records. This is explained further in [Duplicate Tickers](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Duplicate-Tickers).
+In this case Quote Loader will look up the price for AAPL but save that price to both the AAPL and AAPL#1 records. This is explained further in [Duplicate Tickers](Duplicate-Tickers).
 
 ## Start
 
 When you start the extension you will see a screen similar to this:
 
-![quoteload3200mainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteload3200mainlabel.jpg)
+![quoteload3200mainlabel.jpg](https://raw.githubusercontent.com/wiki/TheInfiniteKind/moneydance_open/MB/images/quoteload3200mainlabel.jpg)
 
 Quote Loader has three sets of information:
 
@@ -66,16 +66,17 @@ The Securities and Exchange Rate tables can be sorted on all columns except the 
 
 The data is described on the following pages:
 
-* [Securities](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Quote-Loader-Securities)
-* [Exchange Rates](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Quote-Loader-Exchange-Rates)
-* [Parameters](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Quote-Loader-Parameters)
+* [Securities](Quote-Loader-Securities)
+* [Exchange Rates](Quote-Loader-Exchange-Rates)
+* [Parameters](Quote-Loader-Parameters)
 
 It is possible to change how Exchange Rates are viewed using the options on the Parameters tab.  You can choose to have Exchange Rates and Securities on the same tab in which case it will look like this:
 
-![quoteload3200main2tabslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteload3200main2tabslabel.jpg)
+![quoteload3200main2tabslabel.jpg](https://raw.githubusercontent.com/wiki/TheInfiniteKind/moneydance_open/MB/images/quoteload3200main2tabslabel.jpg)
+![quoteload3200main2tabslabel.jpg](quoteload3200main2tabslabel.jpg)
 
 The line between the two tables can be moved up or down to suit.
 
 ## Exporting Data ##
 
-Quote Loader can also output data to a Comma Separated Value (CSV) file. ([see Exporting Data](https://github.com/TheInfiniteKind/moneydance_open/wiki/MB/Quote-Loader-Exporting)).
+Quote Loader can also output data to a Comma Separated Value (CSV) file. ([see Exporting Data](Quote-Loader-Exporting)).
