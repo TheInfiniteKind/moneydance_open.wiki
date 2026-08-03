@@ -9,21 +9,24 @@ The information presented here is relevant for Moneydance 2019 onwards.
 
 The extensions available are:
 
-1. [Budget Generator](Budget-Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance.
+- [Budget Generator (budgetgen)](Budget-Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance.
 
-2. [File Display](File-Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file.
+- [Budget Report (budgetreport)](Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories.
 
-3. [Security Price/History Load](Security-Price-and-History-Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices.
+- [File Display (filedisplay)](File-Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file.
 
-4. [Security Transaction Load](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file.
+- [QIF Loader (qifloader)](QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK.
 
-5. [Budget Report](Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories.
+- [Quote Loader (securityquoteload)](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com.
 
-6. [Quote Loader](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com.
+- [Report Writer (reportwriter)](Report-Writer) - a general reporting and data export extension.  This extension can out put selected Moneydance data into a Spreadsheet, a set of .csv files or an h2 database.
 
-7. [QIF Loader](QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK.
+- [Security History Load (securityhistoryload)](Security-Price-and-History-Load) - loads security price history from a .csv file.
 
-8. [Report Writer](Report-Writer) - a general reporting and data export extension.  This extension can out put selected Moneydance data into a Spreadsheet, a set of .csv files or an h2 database.
+- [Security Price Load (securitypriceload)](Security-Price-and-History-Load) - loads security prices from a .csv file.
+
+- [Security Transaction Load (loadsectrans)](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file.
+
 
 ## Preferences
 
@@ -42,6 +45,8 @@ To install any extension please do the following:
 
 1. Download the chosen extension: [IK download folder](https://infinitekind.com/app/md/extensions/)
    or download a preview version: [IK PREVIEW download folder](https://infinitekind.com/app/md/extensions/preview/) 
+
+   Report Writer is a special extension, has not been signed, and is located here: [Report Writer extension download](https://github.com/TheInfiniteKind/moneydance_open/releases/tag/extension-reportwriter-unsigned)
    
 2. Start Moneydance
 3. Select Extensions/Manage Extensions from the menu

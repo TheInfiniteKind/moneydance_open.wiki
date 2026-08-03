@@ -46,8 +46,11 @@ See **[Fields](Report-Writer-Fields)** for a list of fields available.
 
 # Main Screen and Setup #
 
-First you need to download the extension and install it.  The file is called ReportWriter.mxt and it is stored in the Mike Bray Moneydance Download folder (see **[Downloads](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads)**.  Do the following:
+First you need to download the extension and install it.  
 
+* Download the `reportwriter.mxt` file - see: [Downloads](Extensions#Downloads)
+
+Do the following:
 1. Click on the file and download it to your computer.
 2. Run Moneydance
 3. Select Extensions/Manage Extensions

@@ -21,7 +21,8 @@ This extension overcomes this by allowing you to enter the type of expense for e
 
 The extension is provided in a normal Moneydance extension file (.mxt)
 
-* Download thhe budgetgen.mxt file from the \dist folder in this repository
+* Download the `budgetgen.mxt` file - see: [Downloads](Extensions#Downloads)
+
 * Use the Moneydance Extension->Manage Extensions->Add From File to add the extension
 
 ## Use

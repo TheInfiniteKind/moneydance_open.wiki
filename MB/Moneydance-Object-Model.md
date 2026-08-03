@@ -1,6 +1,8 @@
 [Home](Home)>[Moneydance](Moneydance-Information)>Object Model
 
-Here is a derived Object Model.  It shows the relationship between the various data objects within Moneydance.  If you wish to see the contents of your file install the [File Display](File-Display) extension - see: [Downloads](Extensions#Downloads).  It will allow you to traverse the data model.
+Here is a derived Object Model. [File Display](File-Display). It shows the relationship between the various data objects within Moneydance. This extension allows you to traverse the data model.
+
+* Download the `filedisplay.mxt` file - see: [Downloads](Extensions#Downloads)
 
 ![MoneydanceObjectModel2015.jpg](MB/images/MoneydanceObjectModel.jpg)
 
