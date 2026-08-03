@@ -1,1 +1,6 @@
-Welcome to the moneydance_open wiki!
+Welcome to the moneydance_open wiki. This is the home for Open Source extensions that can be installed into Moneydance
+
+Moneydance enables advanced users to develop extensions using a free Extension Developer's Kit that is easy to download and use.
+Please see: [IK Developer page](https://infinitekind.com/developer)
+
+For Mike Bray's migrated wiki visit: [Mike Bray's migrated Wiki](MB)
