@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Quote Loader](Quote Loader)>Run Options
+[Home](MB)>[Extensions](Extensions)>[Quote Loader](New-Quote-Loader)>Run Options
 
 The Quote Loader can run in Manual Mode or Automatic Mode.
 

@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Quote Loader](Quote Loader)>Selection Criteria
+[Home](MB)>[Extensions](Extensions)>[Quote Loader](New-Quote-Loader)>Selection Criteria
 
 The Quote Loader can handle three types of quotations:
 
