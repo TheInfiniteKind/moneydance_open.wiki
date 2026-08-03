@@ -19,7 +19,7 @@ The extensions available are:
 
 5. [Budget Report](MB/Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories. Latest Build 3206.
 
-6. [Quote Loader](MB/New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com. Latest Build 321605.
+6. [Quote Loader](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com. Latest Build 321605.
 
 7. [QIF Loader](MB/QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK. Latest Build 321200.
 
