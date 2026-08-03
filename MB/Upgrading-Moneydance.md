@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](MB)
 
 # Upgrading Moneydance to 2015 #
 

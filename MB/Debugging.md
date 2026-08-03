@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance-Information)>[Development](Development)>Debugging
+[Home](MB)>[Moneydance](Moneydance-Information)>[Development](Development)>Debugging
 
 # Debugging your extension 
 

@@ -1,4 +1,4 @@
-[Home](Home)>Moneydance
+[Home](MB)>Moneydance
 # Information about Moneydance
 
 Infinite Kind (developers of Moneydance) has provided a developer kit that allows users to develop their own extensions in Java.  This kit comprises a set of jar files containing the definition of all packages,classes,fields and methods available and a set of html pages listing the details of those entries.  The amount of information available in these pages ranges from a bare listing of the definition of the code to description on how to use it.

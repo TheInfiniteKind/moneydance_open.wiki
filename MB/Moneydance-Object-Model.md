@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance-Information)>Object Model
+[Home](MB)>[Moneydance](Moneydance-Information)>Object Model
 
 Here is a derived Object Model. [File Display](File-Display). It shows the relationship between the various data objects within Moneydance. This extension allows you to traverse the data model.
 

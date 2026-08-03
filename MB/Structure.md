@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>[Development](Development)>Structure of an Extension
+[Home](MB)>[Moneydance](Moneydance Information)>[Development](Development)>Structure of an Extension
 
 # The Structure of a Moneydance Extension
 

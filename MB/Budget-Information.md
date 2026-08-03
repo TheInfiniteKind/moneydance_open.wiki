@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance-Information)>[Backgound](Background)>Budgets
+[Home](MB)>[Moneydance](Moneydance-Information)>[Backgound](Background)>Budgets
 # Background Information about Budgets
 
 There has been quite a lot of talk in the forums about **Budgets**.  Mainly because the budgeting capabilities of Moneydance are rudimentary at best.  Which has led to a plethora of extensions, mine ([see Extensions](Extensions)) included.  I believe that there is also a misunderstanding on how budgets work.

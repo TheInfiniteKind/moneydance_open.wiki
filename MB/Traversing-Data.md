@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance-Information)>Traversing Data
+[Home](MB)>[Moneydance](Moneydance-Information)>Traversing Data
 
 # Traversing the Data Model
 
