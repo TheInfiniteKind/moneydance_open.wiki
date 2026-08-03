@@ -44,8 +44,8 @@ To debug your extension create a Run Configuration.
 
 ## error.log
 
-Moneydance provides an error log.  It is in the main user directory and called errlog.txt.  If an exception occurs this will be displayed here.
+Moneydance provides an error log.  It is in the main user directory and called `errlog.txt`.  If an exception occurs this will be displayed here.
 
-You can not use *System.out* from within Moneydance but you can use System.err, this is directed to errlog.txt.
+You can not use *`System.out`* from within Moneydance but you can use `System.err`, this is directed to `errlog.txt`. Later builds can access the `AppDebug` logger instead of `System.err`
 
 [Back to Development](Development)
