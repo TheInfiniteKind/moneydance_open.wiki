@@ -25,7 +25,7 @@ The extensions available are:
 
 - [Security Price Load (securitypriceload)](Security-Price-and-History-Load) - loads security prices from a .csv file.
 
-- [Security Transaction Load (loadsectrans)](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file.
+- [Security Transaction Loader (loadsectrans)](Security-Transaction-Loader) - loads transactions from investment and security accounts using a .csv file.
 
 
 ## Preferences

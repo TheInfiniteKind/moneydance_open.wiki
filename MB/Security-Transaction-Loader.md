@@ -1,8 +1,8 @@
-[Home](MB)>[Extensions](Extensions)>Security Transaction Load
+[Home](MB)>[Extensions](Extensions)>Security-Transaction-Loader
 
 # Welcome
 
-Welcome to the wiki for the Moneydance Security Transaction Load Extension
+Welcome to the wiki for the Moneydance Security Transaction Loader Extension
 
 ## What does the extension do
 
@@ -18,4 +18,4 @@ The extension is provided in a normal Moneydance extension file (.mxt)
 
 ## Use
 
-This wiki has an overview of how to use this extension. Start with the [introduction](Security-Transaction-Load-Introduction)
+This wiki has an overview of how to use this extension. Start with the [introduction](Security-Transaction-Loader-Introduction)

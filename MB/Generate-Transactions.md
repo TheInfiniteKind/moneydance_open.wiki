@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Security Transaction Load](Security-Transaction-Load)>Generate Transactions
+[Home](MB)>[Extensions](Extensions)>[Security Transaction Loader](Security-Transaction-Loader)>Generate Transactions
 
 ## Generate Transactions
 

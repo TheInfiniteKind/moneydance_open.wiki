@@ -1,4 +1,4 @@
-[Home](MB)>[Extensions](Extensions)>[Security Transaction Load](Security-Transaction-Load)>View Security Transactions
+[Home](MB)>[Extensions](Extensions)>[Security Transaction Loader](Security-Transaction-Loader)>View Security Transactions
 
 ## View Security Transactions
 
