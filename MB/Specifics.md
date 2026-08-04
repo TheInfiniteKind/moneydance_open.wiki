@@ -23,9 +23,7 @@ I will document relevant listeners as I find them.
 The way the model extension is written means that your extension is running asynchronisely with MD.  The user could close the current file and open a new one whilst your extension is active.  This means that any data you have loaded will become invalid as all of the object references have disappeared.  You need to listen for the file being closed and then act accordingly.  In your Main class override the handleEvent method as follows:
 
 
-```
-#!Java
-
+```java
 @Override
 public void handleEvent(String appEvent) {
 
@@ -48,25 +46,22 @@ public void handleEvent(String appEvent) {
 In 2015 the API has been tidied up.  Where in 2014 the lists returned where a variety of different interfaces all lists of data are returned as Java Lists of a particular type.  For example:
 
 
-```
-#!Java
+```java
+AddressBook lab = objAcctBook.getAddresses();
+List<AddressBookEntry> listAddresses = lab.getAllEntries();
 
-        	AddressBook lab = objAcctBook.getAddresses();
-        	List<AddressBookEntry> listAddresses = lab.getAllEntries();
+BudgetList lb = objAcctBook.getBudgets();
+List<Budget> listBudget = lb.getAllBudgets();
 
-        	BudgetList lb = objAcctBook.getBudgets();
-        	List<Budget> listBudget = lb.getAllBudgets();
+CurrencyTable lct = objAcctBook.getCurrencies();
+List<CurrencyType> listCurr = lct.getAllCurrencies();
 
-         	CurrencyTable lct = objAcctBook.getCurrencies();
-         	List<CurrencyType> listCurr = lct.getAllCurrencies();
+ReportSpecManager lm = objAcctBook.getMemorizedItems();
+List<ReportSpec> lmgraphs = lm.getAllGraphs();
+List<ReportSpec> lmreports = lm.getAllReports();
 
-        	ReportSpecManager lm = objAcctBook.getMemorizedItems();
-        	List<ReportSpec> lmgraphs = lm.getAllGraphs();
-        	List<ReportSpec> lmreports = lm.getAllReports();
-
-        	ReminderSet ls =objAcctBook.getReminders();
-        	List<Reminder> listRem = ls.getAllReminders();
-
+ReminderSet ls =objAcctBook.getReminders();
+List<Reminder> listRem = ls.getAllReminders();
 ```
 
 ## SyncRecord
@@ -74,14 +69,11 @@ In 2015 the API has been tidied up.  Where in 2014 the lists returned where a va
 Another addition to 2015 is the SyncRecord class.  This is not included in the moneydance-dev.jar but some of the classes listed return an instance of this class.  It contains a set of standard <key><value> pairs, for example:
 
 
-```
-#!Java
-
-        	ReportSpec stitem = (ReportSpec) userobj.getobject();
-        	SyncRecord srParms = stitem.getReportParameters();
-        	Set<String> setKeys =srParms.keySet();
-        	String [] keys =setKeys.toArray(new String[setKeys.size()]);
-
+```java
+ReportSpec stitem = (ReportSpec) userobj.getobject();
+SyncRecord srParms = stitem.getReportParameters();
+Set<String> setKeys =srParms.keySet();
+String [] keys =setKeys.toArray(new String[setKeys.size()]);
 ```
 
 Where the documentation specifies a SyncRecord instance as its return type and you wish to manipulate it you will need to reference the main moneydance.jar rather than the moneydance-dev.jar. 
@@ -89,26 +81,21 @@ Where the documentation specifies a SyncRecord instance as its return type and y
 Both the <key> and the <value> are strings but you can set almost any type by using a variation of the put(method).  If you look at the expansion of the class you will see items such as:
 
 
-```
-#!Java
-
-put (String key, String value)
-put (String key, int value)
-put (String key, double value)
-put (String key, long value)
-put (String key, Object value)
-
+```java
+put(String key, String value);
+put(String key, int value);
+put(String key, double value);
+put(String key, long value);
+put(String key, Object value);
 ```
 
 There are the equivalent get() methods for example:
 
 
+```java
+getString(keyitem, defaultvalue);
+getInt(keyitem, defaultvalue);
+getLong(keyitem, defaultvalue);
 ```
-#!Java
 
-getString(keyitem,defaultvalue);
-getInt(keyitem,defaultvalue);
-getLong(keyitem,defaultvalue);
-
-```
 These methods do the appropriate conversions and store all keys and values as Strings.

@@ -1,4 +1,4 @@
-[Home](MB)>[Moneydance](Moneydance Information)>[Development](Development)>Structure of an Extension
+[Home](MB)>[Moneydance](Moneydance-Information)>[Development](Development)>Structure of an Extension
 
 # The Structure of a Moneydance Extension
 
@@ -6,7 +6,7 @@ The main aspects of an extension are:
 
 * The API
 * The interface with Swing
-* The Object Model
+* The Moneydance Object Model
 * The Preamble
 
 ## The API
@@ -23,11 +23,11 @@ Unfortunately the documentation for the API is not complete.  There are definiti
 
 Moneydance utilises AWT and Swing.  It has already set up an Event Dispatch Thread and therefore the GUI of your extension should not create new threads unless you manage the synchronization with Moneydance.  
 
-## Object Model
+## Moneydance Object Model
 
 Moneydance stores its data as serializations of the main data objects.  You gain access to the data via the API, not by reading a database.  Moneydance takes care of saving its data.
 
-The Object Model is described in this Wiki ([see](Moneydance-Object-Model))
+The Moneydance Object Model is described in this Wiki ([see](Moneydance-Object-Model))
 
 If you wish to save data as part of your extension this will have to be done outside Moneydance.  You can, however, get hold of the directory where your data is held and place files in that directory.  One approach is to create one or more objects that reflect your data and serialize them into the separate file.
 

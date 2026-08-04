@@ -12,12 +12,11 @@ Prices can have commas in them but the price with a comma must be deliminated by
 
 e.g
 
-```
-#!Java
-
+```text
 Code,Stock,Units held,Price (p),Value (£),Cost (£),G/L (£),G/L (%)
 0387510,Fidelity Special Situations Inclusive - Class A - Accumulation (GBP),63.91,"2,749.00","1,756.89","1,489.25",267.64,17.97
 ```
+
 ## Securities
 
 For Securities the Ticker codes can have the Exchange added to them.  The separator can be either a period (.) or a colon (:).  If you wish you can have the extension remove the Exchange before matching with the Moneydance security accounts.

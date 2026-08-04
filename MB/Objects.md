@@ -69,16 +69,13 @@ To create a transaction you need to:
 2. Create SplitTxn(1 or mote)
 3. Add SplitTxn(s) to the ParentTxn with
 
-```
-#!Java
-
+```code
 parentTxn.addSplit(splitTxn);
 ```
+
 4. Register the transaction to the Transaction Set with:
 
-```
-#!Java
-
+```code
 txnSet.txnModified(parentTxn);
 ```
 With 2015 you first create the transaction and then add each individual field before saving it.  Examples are should below:
@@ -95,48 +92,47 @@ A Dividend transaction has two splits.
 
 You need to set the Transfer Type to TRANSFER_TYPE_DIVIDEND with:
 
+```java
+ case AbstractTxn.TRANSFER_TYPE_DIVIDEND :
+     GenerateTransaction objLine2 = modTrans.getLine(i+1);
+     GenerateTransaction objLine3 = modTrans.getLine(i+2);
+     ParentTxn ptTran = new ParentTxn(Main.acctBook);
+     ptTran.setDateInt(objLine.getDate());
+     ptTran.setTaxDateInt(objLine.getDate());
+     ptTran.setCheckNumber(objLine.getCheque());
+     ptTran.setAccount(objLine.getAccount());
+     ptTran.setDescription(objLine.getDesc());
+     ptTran.setMemo("");
+     ptTran.setTransferType(objLine.getTType());
+     ptTran.setParameter(Constants.TAGGEN, objLine.getRef());
+     
+     /*
+      * Amount needs to be negative as SplitTxn will negate parent amount						  * 
+      */ 
+     SplitTxn stTran1 = new SplitTxn(ptTran);
+     stTran1.setCheckNumber(objLine2.getCheque());
+     stTran1.setAccount(objLine2.getAccount());
+     stTran1.setDescription(objLine2.getDesc());
+     stTran1.setAmount(0);
+     stTran1.setParameter(AbstractTxn.TAG_INVST_SPLIT_TYPE, AbstractTxn.TAG_INVST_SPLIT_SEC);
+     ptTran.addSplit(stTran1);
+     SplitTxn stTran2 = new SplitTxn(ptTran);
+     stTran2.setCheckNumber(objLine3.getCheque());
+     stTran2.setAmount(objLine3.getAmount(),1.0D,objLine.getAmount());
+     stTran2.setAccount(objLine3.getAccount());
+     stTran2.setDescription(objLine3.getDesc());
+     stTran2.setParameter(AbstractTxn.TAG_INVST_SPLIT_TYPE, AbstractTxn.TAG_INVST_SPLIT_INC);
+     ptTran.addSplit(stTran2);
+     objLine.setIndex(i);
+     objLine2.setIndex(i+1);
+     objLine3.setIndex(i+1);
+     i+=3;
+     Main.tsTrans.txnModified(ptTran);
+     ptTran.syncItem();
+     stTran1.syncItem();
+     stTran2.syncItem();
 ```
-#!Java
 
-					 case AbstractTxn.TRANSFER_TYPE_DIVIDEND :
-						 GenerateTransaction objLine2 = modTrans.getLine(i+1);
-						 GenerateTransaction objLine3 = modTrans.getLine(i+2);
-						 ParentTxn ptTran = new ParentTxn(Main.acctBook);
-						 ptTran.setDateInt(objLine.getDate());
-						 ptTran.setTaxDateInt(objLine.getDate());
-						 ptTran.setCheckNumber(objLine.getCheque());
-						 ptTran.setAccount(objLine.getAccount());
-						 ptTran.setDescription(objLine.getDesc());
-						 ptTran.setMemo("");
-						 ptTran.setTransferType(objLine.getTType());
-						 ptTran.setParameter(Constants.TAGGEN, objLine.getRef());
-						 
-						 /*
-						  * Amount needs to be negative as SplitTxn will negate parent amount						  * 
-						  */
-						 SplitTxn stTran1 = new SplitTxn(ptTran);
-						 stTran1.setCheckNumber(objLine2.getCheque());
-						 stTran1.setAccount(objLine2.getAccount());
-						 stTran1.setDescription(objLine2.getDesc());
-						 stTran1.setAmount(0);
-						 stTran1.setParameter(AbstractTxn.TAG_INVST_SPLIT_TYPE, AbstractTxn.TAG_INVST_SPLIT_SEC);
-						 ptTran.addSplit(stTran1);
-						 SplitTxn stTran2 = new SplitTxn(ptTran);
-						 stTran2.setCheckNumber(objLine3.getCheque());
-						 stTran2.setAmount(objLine3.getAmount(),1.0D,objLine.getAmount());
-						 stTran2.setAccount(objLine3.getAccount());
-						 stTran2.setDescription(objLine3.getDesc());
-						 stTran2.setParameter(AbstractTxn.TAG_INVST_SPLIT_TYPE, AbstractTxn.TAG_INVST_SPLIT_INC);
-						 ptTran.addSplit(stTran2);
-						 objLine.setIndex(i);
-						 objLine2.setIndex(i+1);
-						 objLine3.setIndex(i+1);
-						 i+=3;
-						 Main.tsTrans.txnModified(ptTran);
-						 ptTran.syncItem();
-						 stTran1.syncItem();
-						 stTran2.syncItem();
-```
 ### Investment income/expense
 
 Same as Dividend though the Transfer Type is TRANSFER_TYPE_MISCINCEXP and the Account on Split TXN 1 is the income/expense category as required.
