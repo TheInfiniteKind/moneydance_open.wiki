@@ -19,7 +19,7 @@ The date range depends on the type of budget set up.  If it is of the _New Style
 
 Budgets of the *Mixed Style* are stored differently and I have not investigated how they work.  All I can say is that they too use the Categories.
 
-Though you can Budget income and expenses it is only against the Categories.  You can not budget against Accounts.  As mentioned in [Accounts Information](Accounts Information) there maybe an **Income** category for each account, however, no transactions are stored against them.  If you budget against these categories there will not be any actuals when you report.
+Though you can Budget income and expenses it is only against the Categories.  You can not budget against Accounts.  As mentioned in [Accounts Information](Accounts-Information) there maybe an **Income** category for each account, however, no transactions are stored against them.  If you budget against these categories there will not be any actuals when you report.
 
 Budgeting is really a prediction of income/expense split by category.  Budget Reporting is a comparison of actuals (Transactions type 2 and 3) against Budget predictions by category.
 

@@ -23,9 +23,7 @@ The option (8) allows you to select the number of decimal digits displayed on th
 You also have the facility to create a .csv file of all prices saved.  This file will have the name:
 
 
-```
-#!python
-
+```text
 priceexportyyyymmddhhmmss.csv
 ```
 and will be stored in the folder chosen by you (field 10).
@@ -42,11 +40,10 @@ Before any files are created you must set the folder where you wish to save the 
 
 The file will be in the format:
 
-```
-#!python
+```text
 ticker,name,price,trade date,volume
 ```
 
 The price will always have a period as the decimal point as the file is a comma separated value file.
 
-[Prev](Quote-Loader-Run-Options)-[Next](Quote Loader Price Options)
+[Prev](Quote-Loader-Run-Options)-[Next](Quote-Loader-Price-Options)

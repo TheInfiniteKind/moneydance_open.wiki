@@ -165,18 +165,18 @@ The data is accessed via the AccountBook, each type is held as a List of ReportS
 ```java
 // list memorized items
 ReportSpecManager lm = acctBook.getMemorizedItems();
-List<ReportSpec> graphs = lm.getAllGraphs(); // use getMemorizedGraphs for sublist
-List<ReportSpec> reports = lm.getAllReports();// use getMemorizedReports for sublist
+List<ReportSpec> graphs = lm.getAllGraphs();   // use getMemorizedGraphs for sublist
+List<ReportSpec> reports = lm.getAllReports(); // use getMemorizedReports for sublist
 /*
  * two types of memorized items, Graphs and Reports
  */
-int graphs = graphs.size();
-int reports = reports.size();
-if (graphs > 0) {
+int graphsSize = graphs.size();
+int reportsSize = reports.size();
+if (graphsSize > 0) {
 	/*
 	 * add graphs to the tree
 	 */
-	for (int i=0;i<graphs;i++) {
+	for (int i=0;i<graphsSize;i++) {
 		if (graphs.get(i).isMemorized()) {
 			myNodeObject mynode = new myNodeObject (EXTRAS_MEMORIZED_GRAPH_ENTRY,lmgraphs.get(i).getName());
 			mynode.setobject(lmgraphs.get(i));
@@ -185,11 +185,11 @@ if (graphs > 0) {
 		}
 	}
 }    		
-if (reports > 0) {
+if (reportsSize > 0) {
 	/*
 	 * add reports to the tree
 	 */
-	for (int i=0;i<reports;i++) {
+	for (int i=0;i<reportsSize;i++) {
 		if (reports.get(i).isMemorized()) {
 			myNodeObject mynode = new myNodeObject (EXTRAS_MEMORIZED_REPORT_ENTRY,lmreports.get(i).getName());
 			mynode.setobject(lmreports.get(i));

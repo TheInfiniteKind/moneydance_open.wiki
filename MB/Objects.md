@@ -2,7 +2,7 @@
 
 # Moneydance Objects
 
-First read [Traversing the Data](Traversing Data) for information about the main objects.  The information here is about the other objects.
+First read [Traversing the Data](Traversing-Data) for information about the main objects.  The information here is about the other objects.
 
 ## MoneydanceSyncableItem
 
@@ -33,7 +33,7 @@ The AccountBook holds details of the current file and where it is located within
 
 ## Accounts
 
-All types of Accounts are held in the same structure ([see Traversing Data](Traversing Data)).  There is a nested class of the Account class which gives the type of Account, these are:
+All types of Accounts are held in the same structure see ([Traversing Data](Traversing-Data)).  There is a nested class of the Account class which gives the type of Account, these are:
 
 * Asset
 * Bank
