@@ -8,7 +8,7 @@ In Automatic Mode the program is run on specified dates.  Each time MoneyDance i
 
 To control the run type use the options at the top of the screen, which look like this:
 
-![quoteloadlabeltop30202.jpg](MB/images/2373644778-quoteloadlabeltop30202.jpg)
+![quoteloadlabeltop30202.jpg](MB/images/quoteloadlabeltop30202.jpg)
 
 There are two settings that need to be set up for automatic running.
 
